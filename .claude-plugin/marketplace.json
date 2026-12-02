@@ -1,0 +1,13 @@
+{
+  "name": "julian",
+  "owner": { "name": "Julian Handl" },
+  "description": "Julians Skills als installierbares Claude Code Plugin.",
+  "plugins": [
+    {
+      "name": "julian-skills",
+      "source": "./",
+      "description": "Julians persönliche Agent Skills.",
+      "category": "writing"
+    }
+  ]
+}
