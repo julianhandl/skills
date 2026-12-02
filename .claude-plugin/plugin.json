@@ -1,10 +1,11 @@
 {
   "name": "julian-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Julians persönliche Agent Skills.",
   "author": { "name": "Julian Handl" },
   "license": "MIT",
   "skills": [
-    "./skills/writing/worldbuilding"
+    "./skills/development/web-development",
+    "./skills/writing/technical-writing"
   ]
 }

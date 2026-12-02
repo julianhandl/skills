@@ -43,7 +43,7 @@ In an existing codebase, read the size from its structure: single HTML files →
 You MUST read the matching guide file(s) from this skill before you write or change any code. They contain the concrete rules and examples you have to follow; this SKILL.md alone is not enough to do the task correctly.
 
 The files are in the `references/` folder in the same directory as this SKILL.md. Read every file that applies to the code you write.
-Always read them with an absolute path: workspace root + `.bob/skills/web-development/references/<file>` (or `.claude/skills/web-development/references/<file>`), e.g. `/path/to/project/.bob/skills/web-development/references/angular.md`.
+Always read them with an absolute path: the directory of this SKILL.md + `references/<file>`, e.g. `<skill-dir>/references/angular.md`. The skill directory is the folder from which this SKILL.md was loaded (for the plugin install: `${CLAUDE_SKILL_DIR}`).
 Do not search for the files with glob. If a read fails, retry with that absolute path. Never continue without the guide.
 
 | Your code is                                             | You MUST read                               |
