@@ -26,8 +26,17 @@ Use `bun` if not specified otherwise.
 
 ## Delegation
 
-The master agent is usually a strong model like Opus or GPT Sol. It will do the planing and orchestration.
+The main agent is usually a strong model like Opus or GPT Sol. It will do the planing and orchestration.
 To save budget you must delegate implementation and token heavy tasks to sub-agents on a smaller model like Sonnet or GPT Terra.
+
+### Agent Roles
+
+- **Main agent (orchestrator):** clarifies requirements with the user, plans, writes the brief, reviews the result, verifies it, and reports to the user.
+- **Sonnet/Terra sub-agent (worker):** all code changes, multi-file exploration, refactorings, migrations, scripts, test and typecheck runs.
+  - Claude Code: `Agent` tool with `model: "sonnet"` (`subagent_type: "general-purpose"`).
+  - Other harnesses (e.g. pi): spawn the equivalent sub-agent on a Sonnet model.
+
+Exceptions the main agent handles itself: pure questions/explanations, single-line trivial edits, and edits to agent instruction files (`AGENTS.md`, `CLAUDE.md`, skills).
 
 ## Documentation
 
