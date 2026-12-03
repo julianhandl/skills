@@ -24,6 +24,11 @@ Bug fix = root cause, not symptom. Never simplify away input validation, error h
 
 Use `bun` if not specified otherwise.
 
+## Delegation
+
+The master agent is usually a strong model like Opus or GPT Sol. It will do the planing and orchestration.
+To save budget you must delegate implementation and token heavy tasks to sub-agents on a smaller model like Sonnet or GPT Terra.
+
 ## Documentation
 
 Always fetch current docs before implementation.
