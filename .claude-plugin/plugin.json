@@ -6,6 +6,7 @@
   "license": "MIT",
   "skills": [
     "./skills/development/web-development",
-    "./skills/writing/technical-writing"
+    "./skills/writing/technical-writing",
+    "./skills/design/design-judge"
   ]
 }

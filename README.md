@@ -76,6 +76,10 @@ Updaten mit `npx skills@latest update`; neue Skills kommen per erneutem `add`.
 
 - **technical-writing** – Technische Dokumentation (Spezifikationen, Guides, Prozeduren, Referenzen, Outlines) mit belastbaren Quellen und klarer Struktur schreiben, überarbeiten und unabhängig reviewen.
 
+### Design
+
+- **design-judge** – Review von Designs (Webseiten, Druckprodukte, Dokumente) nach allgemeinen Vorgaben und Usability Tests.
+
 ## Neuen Skill hinzufügen
 
 1. Ordner `skills/<kategorie>/<skill-name>/` anlegen mit einer `SKILL.md` (Frontmatter: `name`, `description`).
